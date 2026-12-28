@@ -1,29 +1,30 @@
-# PLATFORMER 2D STARTER BY GAMES2PLAY STUDIOS
-Also available on [Godot Asset Store](https://store.godotengine.org/asset/g2playstudios/platformer-2d-starter-kit/) and [Asset Library](https://godotengine.org/asset-library/asset/2201)
+# Ghost Alone
 
-This starter kit includes all the essential mechanics for your 2d platformer game. Using this kit,
-you will be able to make your own 2d platformer in no time.
+**Oynanabilir sürüm (itch.io):** https://ayseceribas.itch.io/ghost-alone
 
-**This Kit Includes:**
-- Juicy Platformer Controller
-- Animated Player
-- 2 Demo Levels
-- Level Management
-- Score System
-- Sound Effects
+## 1. Proje Hakkında
+**Ghost Alone**, anılarını kaybetmiş küçük bir hayaletin 2D platform dünyasında geçmişini geri kazanmaya çalıştığı bir platform oyunudur. Temel fikir, oyuncuyu iyi anıları toplamaya teşvik ederken kötü anılardan kaçınmaya yönlendiren sade ve atmosferik bir deneyim sunmaktır.
 
-The code is documented for better understanding and each script and function is documented with its purpose.
-The code is also beginner friendly, who wants to learn by diving directly into the coding game!
+## 2. Oynanış
+- **Amaç:** Küçük hayaleti bölümlerde yönlendirerek kayıp iyi anılarını toplamak.
+- **Temel Mekanikler ve Oyun Döngüsü:** Platformlar üzerinde hareket etme, zıplama, ödül niteliğindeki iyi anıları toplama ve dokunulduğunda yanmaya sebep olan kötü anı tuzaklarından kaçınma.
 
-## Screenshots
-![2D Platformer Starter Kit Splash](https://github.com/AdilDevStuff/2D-Platformer-Starter-Kit/assets/94475453/0714f861-5db9-4c49-a5a7-c00708c0f9b5)
-![2D Starter Platformer SS 1](https://github.com/AdilDevStuff/2D-Platformer-Starter-Kit/assets/94475453/566dafe8-273d-4b60-97f6-4b29930c9eca)
-![2D Starter Platformer SS 2](https://github.com/AdilDevStuff/2D-Platformer-Starter-Kit/assets/94475453/aab09d8c-b7d7-459e-9313-9ec62bd585b8)
+## 3. Kontroller
+| Tuş | İşlev |
+| --- | --- |
+| **Sol / Sağ Ok** | Yatay hareket |
+| **Space (Boşluk)** | Zıplama |
 
-## Credits
+## 4. Özellikler
+- 2D platform oynanışı ve sade kontrol şeması.
+- Ödül (iyi anılar) ve tuzak (kötü anılar) mekanikleri.
+- Geliştiriciye ait özgün karakter, nesne ve geçiş çizimleri.
+- Web (HTML5) olarak tarayıcıda doğrudan oynanabilir sürüm.
 
-**2D Assets**
-www.Kenney.nl
+## 5. Ekran Görüntüleri
+Oyun içi ekran görüntülerine ve oynanış önizlemesine [itch.io sayfasından](https://ayseceribas.itch.io/ghost-alone) ulaşabilirsiniz.
 
-**Sound Fx**
-Gdfxr (Sfxr plugin for godot)
+## 6. Kurulum ve Çalıştırma
+1. Bu depoyu indirin (**Code > Download ZIP**) veya klonlayın:
+   ```bash
+   git clone [https://github.com/kayseceribas18-beep/ghost_alone.git](https://github.com/kayseceribas18-beep/ghost_alone.git)
