@@ -27,4 +27,4 @@ Oyun içi ekran görüntülerine ve oynanış önizlemesine [itch.io sayfasında
 ## 6. Kurulum ve Çalıştırma
 1. Bu depoyu indirin (**Code > Download ZIP**) veya klonlayın:
    ```bash
-   git clone [https://github.com/kayseceribas18-beep/ghost_alone.git](https://github.com/kayseceribas18-beep/ghost_alone.git)
+   git clone [https://github.com/kayseceribas18-beep/ghost_alone)
